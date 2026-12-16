@@ -48,7 +48,7 @@ I'm a student developer from Korea 🇰🇷, currently based in Vancouver, Canad
 
 ---
 
-### [SpeechPath Lab](https://myungjoon.com/blog/introducing-speechpath-lab) · [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/speechpath-lab/id6831788034)
+### [SpeechPath Lab](https://myungjoon.com/speechpath/lab) · [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/speechpath-lab/id6831788034)
 > **New** | A companion lab app for SpeechPath 2.0. Say short phrases, and your lip movements help build SpeechPath 2.0's lip guides. Only tracking numbers are saved — never video or audio. For adults 18 and over.
 
 ![iOS 26+](https://img.shields.io/badge/iOS_26%2B-000000?style=flat-square&logo=apple&logoColor=white)
