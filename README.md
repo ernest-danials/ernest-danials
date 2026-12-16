@@ -23,7 +23,7 @@ I'm a student developer from Korea 🇰🇷, currently based in Vancouver, Canad
 - 🏆 **Swift Student Challenge 2025 Winner**
 - 📱 Specialising in **SwiftUI** and native iOS & iPadOS development
 - 🌏 Bilingual — Korean & English
-- 🔭 Currently working on **Madi**, a writing app for language learners
+- 🔭 Currently working on **Madi**, a writing app for language learners, and **SpeechPath 2.0**
 - 🏫 IB Diploma Programme student
 
 ---
@@ -41,10 +41,17 @@ I'm a student developer from Korea 🇰🇷, currently based in Vancouver, Canad
 ## 📱 Projects
 
 ### [SpeechPath](https://myungjoon.com/speechpath) · [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/speechpath/id6745437939)
-> **Swift Student Challenge 2025 Winner** | SpeechPath is an app that aims to help deaf individuals learn and improve their English pronunciation. Through visual representation and feedback, SpeechPath breaks the barrier to spoken language.
+> **Swift Student Challenge 2025 Winner** | SpeechPath is an app that aims to help deaf and hard of hearing individuals learn and improve their English pronunciation. Through visual representation and feedback, SpeechPath breaks the barrier to spoken language.
 
 ![iOS 18+](https://img.shields.io/badge/iOS_18%2B-000000?style=flat-square&logo=apple&logoColor=white)
 ![iPadOS 18+](https://img.shields.io/badge/iPadOS_18%2B-000000?style=flat-square&logo=apple&logoColor=white)
+
+---
+
+### [SpeechPath Lab](https://myungjoon.com/speechpath/lab) · [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apps.apple.com/us/app/speechpath-lab/id6831788034)
+> **New** | A companion lab app for SpeechPath 2.0. Say short phrases, and your lip movements help build SpeechPath 2.0's lip guides. Only tracking numbers are saved — never video or audio. For adults 18 and over.
+
+![iOS 26+](https://img.shields.io/badge/iOS_26%2B-000000?style=flat-square&logo=apple&logoColor=white)
 
 ---
 
@@ -64,7 +71,7 @@ I'm a student developer from Korea 🇰🇷, currently based in Vancouver, Canad
 ---
 
 ### [Accelab](https://myungjoon.com/accelab) · [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white)](https://apple.co/4nPsBqc) · [![GitHub](https://img.shields.io/badge/Open_Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ernest-danials/Accelab) · [![DeepWiki](https://img.shields.io/badge/DeepWiki-5C4EE5?style=flat-square&logoColor=white)](https://deepwiki.com/ernest-danials/Accelab)
-> Helps physics students collect lab data without expensive equipment. Film a run or choose a video, mark a known length, and Accelab tracks a cart on an air track — or an object in flight — and turns it into data ready for CSV or Desmos. The original sensor method, with an iPhone attached to the cart, is still there too.
+> Helps physics students collect lab data without expensive equipment. Film a run or choose a video, mark a known length, and Accelab tracks a cart on an air track, an object in flight or something moving in a circle, and turns it into data ready for CSV or Desmos. The original sensor method, with an iPhone attached to the cart, is still there too.
 
 ![iOS 26+](https://img.shields.io/badge/iOS_26%2B-000000?style=flat-square&logo=apple&logoColor=white)
 ![MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
